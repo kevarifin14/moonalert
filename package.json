@@ -1,0 +1,11 @@
+{
+  "name": "moonalert",
+  "version": "1.0.0",
+  "description": "Set price alerts for tokens and get notified when they trigger",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["crypto", "price-alerts", "moonpay"],
+  "license": "MIT"
+}
